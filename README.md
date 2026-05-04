@@ -97,7 +97,3 @@ procmon/
 ```
 
 ---
-
-## License
-
-MIT License — feel free to use, modify and distribute.
