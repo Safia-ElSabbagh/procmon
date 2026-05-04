@@ -1,6 +1,3 @@
-//Name: Safia Mohamed
-//ID: 20231088
-//Part 3
 #include <stdio.h>
 #include <stdbool.h>
 #include <stdlib.h>
