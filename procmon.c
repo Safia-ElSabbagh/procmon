@@ -221,7 +221,7 @@ int main() {
     cpuStatRead(&prev);  //first cpu read
 
     while(true){
-        printf(BLU "Mini-HTOP V2 Pro\n" RESET);
+        printf(BLU "procmon\n" RESET);
         printf("Press " YEL "q" RESET " to quit\n\n"); 
     
         char c;
